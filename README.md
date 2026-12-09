@@ -22,8 +22,8 @@ Point people and agents at [VALUES.md](VALUES.md). [ADOPTING.md](ADOPTING.md) ha
 
 ## Changing the values
 
-The values change rarely and on purpose. Open a pull request that says which value changes and why, and keep the old meaning in the commit history. [CHANGELOG.md](CHANGELOG.md) lists every change.
+The values change rarely and on purpose. Open a pull request that says which value changes and why, and keep the old meaning in the commit history. [CHANGELOG.md](CHANGELOG.md) lists every change. Sign off each commit with `git commit -s` under the [Developer Certificate of Origin](https://developercertificate.org); if an AI agent wrote it, you sign it off.
 
 ## License
 
-The text in this repo is licensed under [CC BY 4.0](LICENSE). Share and adapt it, with credit to Textor.
+Copyright © 2026 Textor and contributors. The text in this repo is licensed under [CC BY 4.0](LICENSE). Share and adapt it, with credit to Textor.
